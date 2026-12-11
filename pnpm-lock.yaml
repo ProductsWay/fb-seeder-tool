@@ -7,10 +7,10 @@ settings:
 dependencies:
   '@hookform/devtools':
     specifier: 4.4.0
-    version: 4.4.0(@types/react@18.3.31)(react-dom@18.3.1)(react@18.3.1)
+    version: 4.4.0(@types/react@18.3.32)(react-dom@18.3.1)(react@18.3.1)
   '@mantine/core':
     specifier: 5.10.5
-    version: 5.10.5(@emotion/react@11.11.3)(@mantine/hooks@5.10.5)(@types/react@18.3.31)(react-dom@18.3.1)(react@18.3.1)
+    version: 5.10.5(@emotion/react@11.11.3)(@mantine/hooks@5.10.5)(@types/react@18.3.32)(react-dom@18.3.1)(react@18.3.1)
   '@mantine/hooks':
     specifier: 5.10.5
     version: 5.10.5(react@18.3.1)
@@ -31,7 +31,7 @@ dependencies:
     version: 3.9.4
   jotai:
     specifier: 2.20.3
-    version: 2.20.3(@babel/core@7.28.4)(@types/react@18.3.31)(react@18.3.1)
+    version: 2.20.3(@babel/core@7.28.4)(@types/react@18.3.32)(react@18.3.1)
   mitt:
     specifier: 3.0.1
     version: 3.0.1
@@ -51,34 +51,34 @@ dependencies:
     specifier: 4.1.2
     version: 4.1.2(react@18.3.1)
   react-hook-form:
-    specifier: 7.92.0
-    version: 7.92.0(@types/react@18.3.31)(react@18.3.1)
+    specifier: 7.93.0
+    version: 7.93.0(@types/react@18.3.32)(react@18.3.1)
   react-hot-toast:
     specifier: 2.6.1
-    version: 2.6.1(@types/react-dom@18.3.7)(@types/react@18.3.31)(react-dom@18.3.1)(react@18.3.1)
+    version: 2.6.1(@types/react-dom@18.3.7)(@types/react@18.3.32)(react-dom@18.3.1)(react@18.3.1)
   use-local-storage-state:
     specifier: 19.5.0
     version: 19.5.0(react-dom@18.3.1)(react@18.3.1)
 
 devDependencies:
   '@playwright/test':
-    specifier: 1.65.0
-    version: 1.65.0
+    specifier: 1.66.0
+    version: 1.66.0
   '@tauri-apps/cli':
     specifier: 1.6.3
     version: 1.6.3
   '@testing-library/react':
     specifier: 14.3.1
-    version: 14.3.1(@types/react@18.3.31)(react-dom@18.3.1)(react@18.3.1)
+    version: 14.3.1(@types/react@18.3.32)(react-dom@18.3.1)(react@18.3.1)
   '@trivago/prettier-plugin-sort-imports':
     specifier: 4.3.0
-    version: 4.3.0(prettier@3.10.0)
+    version: 4.3.0(prettier@3.10.2)
   '@types/react':
-    specifier: 18.3.31
-    version: 18.3.31
+    specifier: 18.3.32
+    version: 18.3.32
   '@types/react-dom':
     specifier: 18.3.7
-    version: 18.3.7(@types/react@18.3.31)
+    version: 18.3.7(@types/react@18.3.32)
   '@typescript-eslint/eslint-plugin':
     specifier: 6.21.0
     version: 6.21.0(@typescript-eslint/parser@6.21.0)(eslint@8.57.1)(typescript@5.9.3)
@@ -89,8 +89,8 @@ devDependencies:
     specifier: 4.7.0
     version: 4.7.0(vite@5.2.13)
   autoprefixer:
-    specifier: 10.6.2
-    version: 10.6.2(postcss@8.5.6)
+    specifier: 10.7.1
+    version: 10.7.1(postcss@8.5.6)
   c8:
     specifier: 8.0.1
     version: 8.0.1
@@ -99,7 +99,7 @@ devDependencies:
     version: 8.57.1
   eslint-config-productsway:
     specifier: 1.3.4
-    version: 1.3.4(@typescript-eslint/eslint-plugin@6.21.0)(@typescript-eslint/parser@6.21.0)(eslint@8.57.1)(prettier@3.10.0)(typescript@5.9.3)
+    version: 1.3.4(@typescript-eslint/eslint-plugin@6.21.0)(@typescript-eslint/parser@6.21.0)(eslint@8.57.1)(prettier@3.10.2)(typescript@5.9.3)
   happy-dom:
     specifier: 10.11.2
     version: 10.11.2
@@ -116,14 +116,14 @@ devDependencies:
     specifier: 8.5.6
     version: 8.5.6
   prettier:
-    specifier: 3.10.0
-    version: 3.10.0
+    specifier: 3.10.2
+    version: 3.10.2
   prettier-plugin-tailwindcss:
     specifier: 0.8.1
-    version: 0.8.1(@trivago/prettier-plugin-sort-imports@4.3.0)(prettier@3.10.0)
+    version: 0.8.1(@trivago/prettier-plugin-sort-imports@4.3.0)(prettier@3.10.2)
   rustywind:
-    specifier: 0.28.0
-    version: 0.28.0
+    specifier: 0.29.0
+    version: 0.29.0
   sort-package-json:
     specifier: 2.15.1
     version: 2.15.1
@@ -236,7 +236,7 @@ packages:
     dependencies:
       '@babel/compat-data': 7.28.4
       '@babel/helper-validator-option': 7.27.1
-      browserslist: 4.26.3
+      browserslist: 4.29.5
       lru-cache: 5.1.1
       semver: 6.3.1
 
@@ -537,7 +537,7 @@ packages:
     resolution: {integrity: sha512-W2P2c/VRW1/1tLox0mVUalvnWXxavmv/Oum2aPsRcoDJuob75FC3Y8FbpfLwUegRcxINtGUMPq0tFCvYNTBXNA==}
     dev: false
 
-  /@emotion/react@11.11.3(@types/react@18.3.31)(react@18.3.1):
+  /@emotion/react@11.11.3(@types/react@18.3.32)(react@18.3.1):
     resolution: {integrity: sha512-Cnn0kuq4DoONOMcnoVsTOR8E+AdnKFf//6kUWc4LCdnxj31pZWn7rIULd6Y7/Js1PiPHzn7SKCM9vB/jBni8eA==}
     peerDependencies:
       '@types/react': '*'
@@ -553,7 +553,7 @@ packages:
       '@emotion/use-insertion-effect-with-fallbacks': 1.0.1(react@18.3.1)
       '@emotion/utils': 1.2.1
       '@emotion/weak-memoize': 0.3.1
-      '@types/react': 18.3.31
+      '@types/react': 18.3.32
       hoist-non-react-statics: 3.3.2
       react: 18.3.1
     transitivePeerDependencies:
@@ -567,14 +567,14 @@ packages:
       '@emotion/memoize': 0.8.1
       '@emotion/unitless': 0.8.1
       '@emotion/utils': 1.2.1
-      csstype: 3.1.3
+      csstype: 3.2.3
     dev: false
 
   /@emotion/sheet@1.2.2:
     resolution: {integrity: sha512-0QBtGvaqtWi+nx6doRwDdBIzhNdZrXUppvTM4dtZZWEGTXL/XE/yJxLMGlDT1Gt+UHH5IX1n+jkXyytE/av7OA==}
     dev: false
 
-  /@emotion/styled@11.11.0(@emotion/react@11.11.3)(@types/react@18.3.31)(react@18.3.1):
+  /@emotion/styled@11.11.0(@emotion/react@11.11.3)(@types/react@18.3.32)(react@18.3.1):
     resolution: {integrity: sha512-hM5Nnvu9P3midq5aaXj4I+lnSfNi7Pmd4EWk1fOZ3pxookaQTNew6bp4JaCBYM4HVFZF9g7UjJmsUmC2JlxOng==}
     peerDependencies:
       '@emotion/react': ^11.0.0-rc.0
@@ -587,11 +587,11 @@ packages:
       '@babel/runtime': 7.23.8
       '@emotion/babel-plugin': 11.11.0
       '@emotion/is-prop-valid': 1.2.1
-      '@emotion/react': 11.11.3(@types/react@18.3.31)(react@18.3.1)
+      '@emotion/react': 11.11.3(@types/react@18.3.32)(react@18.3.1)
       '@emotion/serialize': 1.1.3
       '@emotion/use-insertion-effect-with-fallbacks': 1.0.1(react@18.3.1)
       '@emotion/utils': 1.2.1
-      '@types/react': 18.3.31
+      '@types/react': 18.3.32
       react: 18.3.1
     transitivePeerDependencies:
       - supports-color
@@ -1146,14 +1146,14 @@ packages:
     resolution: {integrity: sha512-9TANp6GPoMtYzQdt54kfAyMmz1+osLlXdg2ENroU7zzrtflTLrrC/lgrIfaSe+Wu0b89GKccT7vxXA0MoAIO+Q==}
     dev: false
 
-  /@hookform/devtools@4.4.0(@types/react@18.3.31)(react-dom@18.3.1)(react@18.3.1):
+  /@hookform/devtools@4.4.0(@types/react@18.3.32)(react-dom@18.3.1)(react@18.3.1):
     resolution: {integrity: sha512-Mtlic+uigoYBPXlfvPBfiYYUZuyMrD3pTjDpVIhL6eCZTvQkHsKBSKeZCvXWUZr8fqrkzDg27N+ZuazLKq6Vmg==}
     peerDependencies:
       react: ^16.8.0 || ^17 || ^18 || ^19
       react-dom: ^16.8.0 || ^17 || ^18 || ^19
     dependencies:
-      '@emotion/react': 11.11.3(@types/react@18.3.31)(react@18.3.1)
-      '@emotion/styled': 11.11.0(@emotion/react@11.11.3)(@types/react@18.3.31)(react@18.3.1)
+      '@emotion/react': 11.11.3(@types/react@18.3.32)(react@18.3.1)
+      '@emotion/styled': 11.11.0(@emotion/react@11.11.3)(@types/react@18.3.32)(react@18.3.1)
       '@types/lodash': 4.14.202
       little-state-machine: 4.8.0(react@18.3.1)
       lodash: 4.17.21
@@ -1248,7 +1248,7 @@ packages:
       '@jridgewell/resolve-uri': 3.1.1
       '@jridgewell/sourcemap-codec': 1.5.5
 
-  /@mantine/core@5.10.5(@emotion/react@11.11.3)(@mantine/hooks@5.10.5)(@types/react@18.3.31)(react-dom@18.3.1)(react@18.3.1):
+  /@mantine/core@5.10.5(@emotion/react@11.11.3)(@mantine/hooks@5.10.5)(@types/react@18.3.32)(react-dom@18.3.1)(react@18.3.1):
     resolution: {integrity: sha512-F4tqHSEVM9D6/iSqHfPda+Xl5XgSEPHAAkT01Zwzj4Jnbd10qGrlqr/SFUop2CIcuKYnmra9XltUahUPXBC2BQ==}
     peerDependencies:
       '@mantine/hooks': 5.10.5
@@ -1262,7 +1262,7 @@ packages:
       '@radix-ui/react-scroll-area': 1.0.2(react-dom@18.3.1)(react@18.3.1)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
-      react-textarea-autosize: 8.3.4(@types/react@18.3.31)(react@18.3.1)
+      react-textarea-autosize: 8.3.4(@types/react@18.3.32)(react@18.3.1)
     transitivePeerDependencies:
       - '@emotion/react'
       - '@types/react'
@@ -1284,7 +1284,7 @@ packages:
       react: '>=16.8.0'
       react-dom: '>=16.8.0'
     dependencies:
-      '@mantine/core': 5.10.5(@emotion/react@11.11.3)(@mantine/hooks@5.10.5)(@types/react@18.3.31)(react-dom@18.3.1)(react@18.3.1)
+      '@mantine/core': 5.10.5(@emotion/react@11.11.3)(@mantine/hooks@5.10.5)(@types/react@18.3.32)(react-dom@18.3.1)(react@18.3.1)
       '@mantine/hooks': 5.10.5(react@18.3.1)
       '@tabler/icons': 1.119.0(react-dom@18.3.1)(react@18.3.1)
       quill-mention: 3.4.1
@@ -1300,7 +1300,7 @@ packages:
       react: '>=16.8.0'
       react-dom: '>=16.8.0'
     dependencies:
-      '@emotion/react': 11.11.3(@types/react@18.3.31)(react@18.3.1)
+      '@emotion/react': 11.11.3(@types/react@18.3.32)(react@18.3.1)
       clsx: 1.1.1
       csstype: 3.0.9
       react: 18.3.1
@@ -1352,12 +1352,12 @@ packages:
     requiresBuild: true
     optional: true
 
-  /@playwright/test@1.65.0:
-    resolution: {integrity: sha512-iGURLGuKDLakSEl7Pgfv8h7f+XLT+V861Wfhz0zlEl5nyFuKUopdkFBPKqTllTUp06aOwPuH8iuUEb3yp3MpbQ==}
+  /@playwright/test@1.66.0:
+    resolution: {integrity: sha512-P+EWb/ZNUIcVi5ohPAEZaNk1udV7Q+aW+AuQ4P2QKKOrU90AGjBL4TV0zZKNTON7KkEX6i7OQJisgwIqfozbAw==}
     engines: {node: '>=20'}
     hasBin: true
     dependencies:
-      playwright: 1.65.0
+      playwright: 1.66.0
     dev: true
 
   /@preact/signals-core@1.5.1:
@@ -1795,7 +1795,7 @@ packages:
       pretty-format: 27.5.1
     dev: true
 
-  /@testing-library/react@14.3.1(@types/react@18.3.31)(react-dom@18.3.1)(react@18.3.1):
+  /@testing-library/react@14.3.1(@types/react@18.3.32)(react-dom@18.3.1)(react@18.3.1):
     resolution: {integrity: sha512-H99XjUhWQw0lTgyMN05W3xQG1Nh4lq574D8keFf1dDoNTJgp66VbJozRaczoF+wsiaPJNt/TcnfpLGufGxSrZQ==}
     engines: {node: '>=14'}
     peerDependencies:
@@ -1804,14 +1804,14 @@ packages:
     dependencies:
       '@babel/runtime': 7.23.8
       '@testing-library/dom': 9.3.4
-      '@types/react-dom': 18.3.7(@types/react@18.3.31)
+      '@types/react-dom': 18.3.7(@types/react@18.3.32)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
     transitivePeerDependencies:
       - '@types/react'
     dev: true
 
-  /@trivago/prettier-plugin-sort-imports@4.3.0(prettier@3.10.0):
+  /@trivago/prettier-plugin-sort-imports@4.3.0(prettier@3.10.2):
     resolution: {integrity: sha512-r3n0onD3BTOVUNPhR4lhVK4/pABGpbA7bW3eumZnYdKaHkf1qEC+Mag6DPbGNuuh0eG8AaYj+YqmVHSiGslaTQ==}
     peerDependencies:
       '@vue/compiler-sfc': 3.x
@@ -1826,7 +1826,7 @@ packages:
       '@babel/types': 7.17.0
       javascript-natural-sort: 0.7.1
       lodash: 4.17.21
-      prettier: 3.10.0
+      prettier: 3.10.2
     transitivePeerDependencies:
       - supports-color
     dev: true
@@ -1901,15 +1901,15 @@ packages:
       parchment: 1.1.4
     dev: false
 
-  /@types/react-dom@18.3.7(@types/react@18.3.31):
+  /@types/react-dom@18.3.7(@types/react@18.3.32):
     resolution: {integrity: sha512-MEe3UeoENYVFXzoXEWsvcpg6ZvlrFNlOQ7EOsvhI3CfAXwzPfO8Qwuxd40nepsYKqyyVQnTdEfv68q91yLcKrQ==}
     peerDependencies:
       '@types/react': ^18.0.0
     dependencies:
-      '@types/react': 18.3.31
+      '@types/react': 18.3.32
 
-  /@types/react@18.3.31:
-    resolution: {integrity: sha512-vfEqpXTvwT91yhmwdfouStN2hSKwTvyRs8qpLfADyrq/kxDw0hZM7Wk9Ug1FELj8hIby+S/+kQCSRFF32nv2Qw==}
+  /@types/react@18.3.32:
+    resolution: {integrity: sha512-hKTeN+STHjfr2eS1uLImPsGpmIQD5SD8DUTQ+14zSne5CTwRpYh25ggOKG/pFIs2r0JmNYrSv4ZqIL07ipSvOA==}
     dependencies:
       '@types/prop-types': 15.7.11
       csstype: 3.2.3
@@ -2498,15 +2498,15 @@ packages:
     engines: {node: '>=8.0.0'}
     dev: false
 
-  /autoprefixer@10.6.2(postcss@8.5.6):
-    resolution: {integrity: sha512-VOw9/yGTGwPPgzFcODtcv6zhEPIeIWkRSe10L2ri2f5vZ7ID7lCt6jZzRF5/ubgOZ+szYydmEF5AYsA5jxX1tA==}
+  /autoprefixer@10.7.1(postcss@8.5.6):
+    resolution: {integrity: sha512-31gytPEDUG/d6BMWYKP32EyyLmA0fxcR1sRuLsaOXrxq4qNVFcRLx9SUuWRqqoNzpynlxcyDHvCuOMjnWNJ9mQ==}
     engines: {node: ^10 || ^12 || >=14}
     hasBin: true
     peerDependencies:
       postcss: ^8.1.0
     dependencies:
-      browserslist: 4.29.5
-      caniuse-lite: 1.0.30001826
+      browserslist: 4.29.6
+      caniuse-lite: 1.0.30001832
       fraction.js: 5.3.4
       picocolors: 1.1.1
       postcss: 8.5.6
@@ -2550,11 +2550,12 @@ packages:
     resolution: {integrity: sha512-GNk8KX52CHqeNKGk8+7tZnQab/2k1t/BgrUHPKNdijzpEhF1saPQZHVKb6m5loSAxB39gyrTYw34Qf9CQ3u1qQ==}
     engines: {node: '>=6.0.0'}
     hasBin: true
-    dev: true
 
-  /baseline-browser-mapping@2.8.15:
-    resolution: {integrity: sha512-qsJ8/X+UypqxHXN75M7dF88jNK37dLBRW7LeUzCPz+TNs37G8cfWy9nWzS+LS//g600zrt2le9KuXt0rWfDz5Q==}
+  /baseline-browser-mapping@2.11.44:
+    resolution: {integrity: sha512-PLpJYAY52EQ4M5wQLvf3P4xUN5YkMKgvSj4blxNwUphH7AqgHzXSscLg1xGVHJp0Q7bWAONvTQ8NjUo3R5ERIw==}
+    engines: {node: '>=6.0.0'}
     hasBin: true
+    dev: true
 
   /binary-extensions@2.2.0:
     resolution: {integrity: sha512-jDctJ/IVQbZoJykoeHbhXpOlNBqGNcwXJKJog42E5HDPUwQTSdjCHdihjj0DlnheQ7blbT6dHOafNAiS8ooQKA==}
@@ -2578,17 +2579,6 @@ packages:
     dependencies:
       fill-range: 7.1.1
 
-  /browserslist@4.26.3:
-    resolution: {integrity: sha512-lAUU+02RFBuCKQPj/P6NgjlbCnLBMp4UtgTx7vNHd3XSIJF87s9a5rA3aH2yw3GS9DqZAUbOtZdCCiZeVRqt0w==}
-    engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
-    hasBin: true
-    dependencies:
-      baseline-browser-mapping: 2.8.15
-      caniuse-lite: 1.0.30001749
-      electron-to-chromium: 1.5.233
-      node-releases: 2.0.23
-      update-browserslist-db: 1.1.3(browserslist@4.26.3)
-
   /browserslist@4.29.5:
     resolution: {integrity: sha512-khTmKu5NGYTotqcYo8Bew2k4RAE9PuXRSFRXG2lQBrCEQHyeQ/vX6gKMxfokwywBsLiXZMnHsmWMG1pnO8J7uQ==}
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
@@ -2599,6 +2589,17 @@ packages:
       electron-to-chromium: 1.5.481
       node-releases: 2.0.63
       update-browserslist-db: 1.3.4(browserslist@4.29.5)
+
+  /browserslist@4.29.6:
+    resolution: {integrity: sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==}
+    engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
+    hasBin: true
+    dependencies:
+      baseline-browser-mapping: 2.11.44
+      caniuse-lite: 1.0.30001832
+      electron-to-chromium: 1.5.506
+      node-releases: 2.0.69
+      update-browserslist-db: 1.4.0(browserslist@4.29.6)
     dev: true
 
   /buffer@6.0.3:
@@ -2676,11 +2677,11 @@ packages:
     resolution: {integrity: sha512-QOSvevhslijgYwRx6Rv7zKdMF8lbRmx+uQGx2+vDc+KI/eBnsy9kit5aj23AgGu3pa4t9AgwbnXWqS+iOY+2aA==}
     engines: {node: '>= 6'}
 
-  /caniuse-lite@1.0.30001749:
-    resolution: {integrity: sha512-0rw2fJOmLfnzCRbkm8EyHL8SvI2Apu5UbnQuTsJ0ClgrH8hcwFooJ1s5R0EP8o8aVrFu8++ae29Kt9/gZAZp/Q==}
-
   /caniuse-lite@1.0.30001826:
     resolution: {integrity: sha512-wTB+9tIbLro/BCXwLuNV1meHE4L9dS6dArMDwgYfNBPMYScqClHyGunhkCSDtHhe/69Xl0sHlKgBVZ+fNsYtWA==}
+
+  /caniuse-lite@1.0.30001832:
+    resolution: {integrity: sha512-0KbDOsXFf/+Ix/qEevRwpAiXFlsOzDcLU0dJsM9uc8G4q+6lzuJ60mz0qZoRPmdXD4lrd6Vl5iC1fn1zw8Qgvw==}
     dev: true
 
   /chai@4.4.1:
@@ -3061,11 +3062,11 @@ packages:
   /eastasianwidth@0.2.0:
     resolution: {integrity: sha512-I88TYZWc9XiYHRQ4/3c5rjjfgkjhLyW2luGIheGERbNQ6OY7yTybanSpDXZa8y7VUP9YmDcYa+eyq4ca7iLqWA==}
 
-  /electron-to-chromium@1.5.233:
-    resolution: {integrity: sha512-iUdTQSf7EFXsDdQsp8MwJz5SVk4APEFqXU/S47OtQ0YLqacSwPXdZ5vRlMX3neb07Cy2vgioNuRnWUXFwuslkg==}
-
   /electron-to-chromium@1.5.481:
     resolution: {integrity: sha512-dNUsbAP6E2S1dHIYEuN3cQ0dViThjMtpVRheGdvv5HgHFtzLi4Cu4Mbzms85YggP3Eh2VVZTl5+XxEN8ofCbmQ==}
+
+  /electron-to-chromium@1.5.506:
+    resolution: {integrity: sha512-JhFskueBono6E/zOUXtRaCigBZ/jMcHXk5xhm3yIoQxTTSjmtff89uj8JbI7xUxRYuTJ5FhArUlfqF1MkD+wjw==}
     dev: true
 
   /emoji-regex@8.0.0:
@@ -3400,7 +3401,7 @@ packages:
       eslint: 8.57.1
     dev: true
 
-  /eslint-config-productsway@1.3.4(@typescript-eslint/eslint-plugin@6.21.0)(@typescript-eslint/parser@6.21.0)(eslint@8.57.1)(prettier@3.10.0)(typescript@5.9.3):
+  /eslint-config-productsway@1.3.4(@typescript-eslint/eslint-plugin@6.21.0)(@typescript-eslint/parser@6.21.0)(eslint@8.57.1)(prettier@3.10.2)(typescript@5.9.3):
     resolution: {integrity: sha512-RFmsRYMJ7wFpnleRwpHR//NL3+QV8ha+tLfboPmIRZCEYtk1cqGB9b64WqpZ4waf750ARGRqTN+fLEdcXwCGOA==}
     engines: {node: '>=18'}
     peerDependencies:
@@ -3421,7 +3422,7 @@ packages:
       eslint-plugin-react: 7.36.1(eslint@8.57.1)
       eslint-plugin-react-hooks: 4.6.2(eslint@8.57.1)
       eslint-plugin-tsdoc: 0.3.0
-      prettier: 3.10.0
+      prettier: 3.10.2
     transitivePeerDependencies:
       - eslint-import-resolver-typescript
       - eslint-import-resolver-webpack
@@ -4624,7 +4625,7 @@ packages:
     resolution: {integrity: sha512-8wb9Yw966OSxApiCt0K3yNJL8pnNeIv+OEq2YMidz4FKP6nonSRoOXc80iXY4JaN2FC11B9qsNmDsm+ZOfMROA==}
     dev: true
 
-  /jotai@2.20.3(@babel/core@7.28.4)(@types/react@18.3.31)(react@18.3.1):
+  /jotai@2.20.3(@babel/core@7.28.4)(@types/react@18.3.32)(react@18.3.1):
     resolution: {integrity: sha512-N8L9FUbeGDP+0qNJw1FebOxt+5hk+jTOwUA2LlRE4C081jUcY6F1T/FSETp4DT2/INMtiSRZyNm2D+yZdzrSgA==}
     engines: {node: '>=12.20.0'}
     peerDependencies:
@@ -4643,7 +4644,7 @@ packages:
         optional: true
     dependencies:
       '@babel/core': 7.28.4
-      '@types/react': 18.3.31
+      '@types/react': 18.3.32
       react: 18.3.1
     dev: false
 
@@ -4926,11 +4927,12 @@ packages:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
     dev: true
 
-  /node-releases@2.0.23:
-    resolution: {integrity: sha512-cCmFDMSm26S6tQSDpBCg/NR8NENrVPhAJSf+XbxBG4rPFaaonlEoE9wHQmun+cls499TQGSb7ZyPBRlzgKfpeg==}
-
   /node-releases@2.0.63:
     resolution: {integrity: sha512-6li2QanLsAXpIH2R6j77MzRyvOyrvdTqlKtO4CgBdHGNvN99ZZfyxszHc5o5+IZBWD5u6Hzwg83JoGXmqZNG9Q==}
+    engines: {node: '>=18'}
+
+  /node-releases@2.0.69:
+    resolution: {integrity: sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==}
     engines: {node: '>=18'}
     dev: true
 
@@ -5246,18 +5248,18 @@ packages:
       pathe: 1.1.2
     dev: true
 
-  /playwright-core@1.65.0:
-    resolution: {integrity: sha512-vNSKgH6YqtN7cdT/L334zo0a+YwkrpicyrHJlWWPIm/Q+Nn2SWInil01oT0mbu96U4GgoRtCYQD9CzJQgju+lA==}
+  /playwright-core@1.66.0:
+    resolution: {integrity: sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==}
     engines: {node: '>=20'}
     hasBin: true
     dev: true
 
-  /playwright@1.65.0:
-    resolution: {integrity: sha512-F3AMWcR44qMBt4kq+6Kb6mX7bjGXshktKFOPULd7reED6ZJWevjbNRqysP7q+AATE9kdPEZBibex1BYsvpVoeA==}
+  /playwright@1.66.0:
+    resolution: {integrity: sha512-GG19jftmeefQi14e+ovv4xQP+ZSZubqV7ZMcszvP27vE9Ke2SX/RlwmToHvq+IWCTZnidHuEWgdG3j8tqgwTfg==}
     engines: {node: '>=20'}
     hasBin: true
     dependencies:
-      playwright-core: 1.65.0
+      playwright-core: 1.66.0
     dev: true
 
   /possible-typed-array-names@1.0.0:
@@ -5341,7 +5343,7 @@ packages:
     engines: {node: '>= 0.8.0'}
     dev: true
 
-  /prettier-plugin-tailwindcss@0.8.1(@trivago/prettier-plugin-sort-imports@4.3.0)(prettier@3.10.0):
+  /prettier-plugin-tailwindcss@0.8.1(@trivago/prettier-plugin-sort-imports@4.3.0)(prettier@3.10.2):
     resolution: {integrity: sha512-iaFMYqDsE4ffdDkn5qup0j5f2aCEBFZrdrZnvu9QKTlWx/iGPeQ4HHu7b7fCPMxeo9nwQBiOAh2nSypdFYWJkw==}
     engines: {node: '>=20.19'}
     peerDependencies:
@@ -5396,12 +5398,12 @@ packages:
       prettier-plugin-svelte:
         optional: true
     dependencies:
-      '@trivago/prettier-plugin-sort-imports': 4.3.0(prettier@3.10.0)
-      prettier: 3.10.0
+      '@trivago/prettier-plugin-sort-imports': 4.3.0(prettier@3.10.2)
+      prettier: 3.10.2
     dev: true
 
-  /prettier@3.10.0:
-    resolution: {integrity: sha512-mBi4765LgjO1PFjlEs7pUeK0nb1bw71c+N4/ItfeUWNdY5cV2pRKaFpbbFRYmDJMO+5ZwzGxHRqHxFZna7iv5w==}
+  /prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
     dev: true
@@ -5497,8 +5499,8 @@ packages:
       react: 18.3.1
     dev: false
 
-  /react-hook-form@7.92.0(@types/react@18.3.31)(react@18.3.1):
-    resolution: {integrity: sha512-O5ILyY5fYHN7N13Pfxpe55KboyNFsJdM03BHpshQkClJd8raugiAUGY7VjifITrfhVxyx81ko25azXCoayhf1w==}
+  /react-hook-form@7.93.0(@types/react@18.3.32)(react@18.3.1):
+    resolution: {integrity: sha512-2SOCGeOwo6l9e9ztFj43WaqfxHYmum0hPtESqbfLxMJVdcDtHk6SU0Jp5ErBDNYilCO6hRJeMu79cqZuMQAhsA==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
       '@types/react': '*'
@@ -5507,11 +5509,11 @@ packages:
       '@types/react':
         optional: true
     dependencies:
-      '@types/react': 18.3.31
+      '@types/react': 18.3.32
       react: 18.3.1
     dev: false
 
-  /react-hot-toast@2.6.1(@types/react-dom@18.3.7)(@types/react@18.3.31)(react-dom@18.3.1)(react@18.3.1):
+  /react-hot-toast@2.6.1(@types/react-dom@18.3.7)(@types/react@18.3.32)(react-dom@18.3.1)(react@18.3.1):
     resolution: {integrity: sha512-gjFsf05dxcku0FkyMtFH+XmYFdA2odXfBVknEr/IZ+XpUjwsgvtY2616sOpUynK+l9ykQDRNpaJ1hYfuximUiA==}
     engines: {node: '>=10'}
     peerDependencies:
@@ -5525,8 +5527,8 @@ packages:
       '@types/react-dom':
         optional: true
     dependencies:
-      '@types/react': 18.3.31
-      '@types/react-dom': 18.3.7(@types/react@18.3.31)
+      '@types/react': 18.3.32
+      '@types/react-dom': 18.3.7(@types/react@18.3.32)
       csstype: 3.1.3
       goober: 2.1.18(csstype@3.1.3)
       react: 18.3.1
@@ -5570,7 +5572,7 @@ packages:
       react-dom: 18.3.1(react@18.3.1)
     dev: false
 
-  /react-textarea-autosize@8.3.4(@types/react@18.3.31)(react@18.3.1):
+  /react-textarea-autosize@8.3.4(@types/react@18.3.32)(react@18.3.1):
     resolution: {integrity: sha512-CdtmP8Dc19xL8/R6sWvtknD/eCXkQr30dtvC4VmGInhRsfF8X/ihXCq6+9l9qbxmKRiq407/7z5fxE7cVWQNgQ==}
     engines: {node: '>=10'}
     peerDependencies:
@@ -5579,7 +5581,7 @@ packages:
       '@babel/runtime': 7.23.8
       react: 18.3.1
       use-composed-ref: 1.3.0(react@18.3.1)
-      use-latest: 1.2.1(@types/react@18.3.31)(react@18.3.1)
+      use-latest: 1.2.1(@types/react@18.3.32)(react@18.3.1)
     transitivePeerDependencies:
       - '@types/react'
     dev: false
@@ -5750,85 +5752,85 @@ packages:
     dependencies:
       queue-microtask: 1.2.3
 
-  /rustywind-darwin-arm64@0.28.0:
-    resolution: {integrity: sha512-kn9m0GJscd6dMyy3camY5bCYJzS6AzCwHYKtNY+IViLHgcHx9ZHGWUJztzw5gZZ9uX6QQhSGnFHDGzIu7Jq2Cw==}
+  /rustywind-darwin-arm64@0.29.0:
+    resolution: {integrity: sha512-0tJsT6urzEnnEXF2GKYwaousIeXm5/DZq6EuWRepRvrRnTFdPne7jydGHfja5jVU4dOMGvcbtt/KnFhcfLNsRw==}
     cpu: [arm64]
     os: [darwin]
     requiresBuild: true
     dev: true
     optional: true
 
-  /rustywind-darwin-x64@0.28.0:
-    resolution: {integrity: sha512-gO/mjUDBSUrmNw2KL23wI5gd3QNGb0b3gA0ID5LYsKwhTqSJ79kHOJo3ud4P1sZrrfrO7qjS4Ns5k0ijMytoYA==}
+  /rustywind-darwin-x64@0.29.0:
+    resolution: {integrity: sha512-5TUrNOn97Bwsx55pSZuDT1ICxkrrTtfvEe8pvOyNpPULTSXuMefUundtF7AbyAaX3VshBkn6TZ7X4fSYZ+KE7A==}
     cpu: [x64]
     os: [darwin]
     requiresBuild: true
     dev: true
     optional: true
 
-  /rustywind-linux-arm-gnueabihf@0.28.0:
-    resolution: {integrity: sha512-WCNz5bonDiRD6E672JYocF2QuynsWzIHAEiRBtEU3ZSzjiwx1GybL8/IH8j5ojMPvh5ifsTFS625ZEeWv3RtPA==}
+  /rustywind-linux-arm-gnueabihf@0.29.0:
+    resolution: {integrity: sha512-QHVS7aPEJj53OT8WevtsLMbaqD8NsH+11gOOevKRvR6h6Z3hsfsumjzSnoOqfS6/u851Ff0yajUArxFuV4QdeQ==}
     cpu: [arm]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /rustywind-linux-arm64-gnu@0.28.0:
-    resolution: {integrity: sha512-oQpezlCO5Si90iOMqDqzQITG0HWcVC7cTvs267FYC0fZmY8gp0qqdlpd2WiwMOIZiXjHSeus+Fki3BCK9Ybeng==}
+  /rustywind-linux-arm64-gnu@0.29.0:
+    resolution: {integrity: sha512-sXHVhFXrDbwTr5iiouEcEaNIH7bJDFcFaZSUTZGwuyKoY3Xvj933qVkhK7DvGEq0hQ1KR/hZ4uukFyY2768Ldw==}
     cpu: [arm64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /rustywind-linux-arm64-musl@0.28.0:
-    resolution: {integrity: sha512-RUWV/HAnnNclCpwUflY9fIoaHeAsgyCM1jLT+NMesYhJn/8f9ywT5pUR7tQ8bd4cJEzWUKhMVKrE1PmFGXPr9A==}
+  /rustywind-linux-arm64-musl@0.29.0:
+    resolution: {integrity: sha512-vsIpylnmEU+Ohrm/sULxF7fH6UaHly+njtFG3CIXTDlizCk80om0A8Toe25pkyMoHPAFL7f+Rl77sfmqQSngrw==}
     cpu: [arm64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /rustywind-linux-x64-musl@0.28.0:
-    resolution: {integrity: sha512-IedD5BRTWK8Uk1BSxcIR1FjgOSmV17LCjE51BRix2bnEy3r9LX47tEIX486LUYbPIGgxdGGo+2kBjMlHMZ50xw==}
+  /rustywind-linux-x64-musl@0.29.0:
+    resolution: {integrity: sha512-QqdVFcEj0qz8I+L1jYXlEOTRWSC0qQ25xkaswuaivqdWXnY6KgI3/eFXIx5RvGCh7VY9AeZS4U6wZbhQ9su4cA==}
     cpu: [x64]
     os: [linux]
     requiresBuild: true
     dev: true
     optional: true
 
-  /rustywind-win32-ia32-msvc@0.28.0:
-    resolution: {integrity: sha512-V40m8cjSbuow5qH95w49EkLjmYxqmwAp4gqHcLHBcsoiuykLN6Uni5aBb1DmjTAvt/eAMVPMVygSWf1rn5BMUQ==}
+  /rustywind-win32-ia32-msvc@0.29.0:
+    resolution: {integrity: sha512-MxO7eKh5MvEhioG56GFilRML6xSlnH9cLM6Mo28sAyumReLAoyoXEoWVeATIu7jj9RXeQ3vQz+goXD4QyF2BcA==}
     cpu: [ia32]
     os: [win32]
     requiresBuild: true
     dev: true
     optional: true
 
-  /rustywind-win32-x64-msvc@0.28.0:
-    resolution: {integrity: sha512-yUXtGPTDPjU9moN5Ys1F6i0BfxvKRTtdGAt2RVbSXJEZa9b8cz0M0VOyaAxY/NIlVa/1vtsl214489QAIFmWZg==}
+  /rustywind-win32-x64-msvc@0.29.0:
+    resolution: {integrity: sha512-YWZFsb+7ikqrGEWFGbntCTgOicBpOKvmvob+LKirGQUcPujpOhqRCs8ARiUB0Z0oPHB79LrAluOwrnij7aSGag==}
     cpu: [x64]
     os: [win32]
     requiresBuild: true
     dev: true
     optional: true
 
-  /rustywind@0.28.0:
-    resolution: {integrity: sha512-HR9+hnc2iUxMnrGsR3trx3W0CgMOaA95/cRNfw3orrR9dm+bPMaf/bB2xIvjRV97nDoxqnYq9+NU92Z7HfqKzw==}
+  /rustywind@0.29.0:
+    resolution: {integrity: sha512-0mCq/MHzwkXqwVwB0rknzu37LKuX5m2r6ci+0eZVLSYQ8moJiyI3OfH86Ljs18zPQlrdzdovT9KQOnLqak0BJA==}
     hasBin: true
     requiresBuild: true
     dependencies:
       detect-libc: 2.1.2
     optionalDependencies:
-      rustywind-darwin-arm64: 0.28.0
-      rustywind-darwin-x64: 0.28.0
-      rustywind-linux-arm-gnueabihf: 0.28.0
-      rustywind-linux-arm64-gnu: 0.28.0
-      rustywind-linux-arm64-musl: 0.28.0
-      rustywind-linux-x64-musl: 0.28.0
-      rustywind-win32-ia32-msvc: 0.28.0
-      rustywind-win32-x64-msvc: 0.28.0
+      rustywind-darwin-arm64: 0.29.0
+      rustywind-darwin-x64: 0.29.0
+      rustywind-linux-arm-gnueabihf: 0.29.0
+      rustywind-linux-arm64-gnu: 0.29.0
+      rustywind-linux-arm64-musl: 0.29.0
+      rustywind-linux-x64-musl: 0.29.0
+      rustywind-win32-ia32-msvc: 0.29.0
+      rustywind-win32-x64-msvc: 0.29.0
     dev: true
 
   /safe-array-concat@1.1.2:
@@ -6589,16 +6591,6 @@ packages:
       which-boxed-primitive: 1.1.1
     dev: true
 
-  /update-browserslist-db@1.1.3(browserslist@4.26.3):
-    resolution: {integrity: sha512-UxhIZQ+QInVdunkDAaiazvvT/+fXL5Osr0JZlJulepYu6Jd7qJtDZjlur0emRlT71EN3ScPoE7gvsuIKKNavKw==}
-    hasBin: true
-    peerDependencies:
-      browserslist: '>= 4.21.0'
-    dependencies:
-      browserslist: 4.26.3
-      escalade: 3.2.0
-      picocolors: 1.1.1
-
   /update-browserslist-db@1.3.4(browserslist@4.29.5):
     resolution: {integrity: sha512-t8wonIOdQyOjtPd2VktlBu6QjTVTks6v8bSi7kd0r2Vll8TK1JYDZtRRdbmCHOAMphkZgrzK+L+vXK4pyZ8t4A==}
     hasBin: true
@@ -6606,6 +6598,16 @@ packages:
       browserslist: '>= 4.21.0'
     dependencies:
       browserslist: 4.29.5
+      escalade: 3.2.0
+      picocolors: 1.1.1
+
+  /update-browserslist-db@1.4.0(browserslist@4.29.6):
+    resolution: {integrity: sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==}
+    hasBin: true
+    peerDependencies:
+      browserslist: '>= 4.21.0'
+    dependencies:
+      browserslist: 4.29.6
       escalade: 3.2.0
       picocolors: 1.1.1
     dev: true
@@ -6635,7 +6637,7 @@ packages:
       react: 18.3.1
     dev: false
 
-  /use-isomorphic-layout-effect@1.1.2(@types/react@18.3.31)(react@18.3.1):
+  /use-isomorphic-layout-effect@1.1.2(@types/react@18.3.32)(react@18.3.1):
     resolution: {integrity: sha512-49L8yCO3iGT/ZF9QttjwLF/ZD9Iwto5LnH5LmEdk/6cFmXddqi2ulF0edxTwjj+7mqvpVVGQWvbXZdn32wRSHA==}
     peerDependencies:
       '@types/react': '*'
@@ -6644,11 +6646,11 @@ packages:
       '@types/react':
         optional: true
     dependencies:
-      '@types/react': 18.3.31
+      '@types/react': 18.3.32
       react: 18.3.1
     dev: false
 
-  /use-latest@1.2.1(@types/react@18.3.31)(react@18.3.1):
+  /use-latest@1.2.1(@types/react@18.3.32)(react@18.3.1):
     resolution: {integrity: sha512-xA+AVm/Wlg3e2P/JiItTziwS7FK92LWrDB0p+hgXloIMuVCeJJ8v6f0eeHyPZaJrM+usM1FkFfbNCrJGs8A/zw==}
     peerDependencies:
       '@types/react': '*'
@@ -6657,9 +6659,9 @@ packages:
       '@types/react':
         optional: true
     dependencies:
-      '@types/react': 18.3.31
+      '@types/react': 18.3.32
       react: 18.3.1
-      use-isomorphic-layout-effect: 1.1.2(@types/react@18.3.31)(react@18.3.1)
+      use-isomorphic-layout-effect: 1.1.2(@types/react@18.3.32)(react@18.3.1)
     dev: false
 
   /use-local-storage-state@19.5.0(react-dom@18.3.1)(react@18.3.1):
